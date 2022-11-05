@@ -39,6 +39,20 @@ The Storage Depot stores shit so that you can build shit. Because without shit, 
 ## Engineers
 
 ## Tech 1 Air Units
+### Neutral: Air Scout
+![Air Scout](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/airscout.png?raw=true)
+
+### Federation of Kala: Sparrow
+![Sparrow](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedsparrow.png?raw=true)
+
+### Federation of Kala: Crow
+![Crow](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedcrow.png?raw=true)
+
+### Loz Alliance: Wasp
+![wasp](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozwasp.png?raw=true)
+
+### Loz Alliance: Bumblebee
+![Bumblebee](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozbumblebee.png?raw=true)
 
 ## Tech 1 Ground Units
 ### Federation of Kala: A.K.
