@@ -1,4 +1,4 @@
-# Economy
+# Economy Structures
 
 ## Tech 0 Economy Structures
 
