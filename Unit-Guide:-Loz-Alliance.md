@@ -1,5 +1,4 @@
 # Commander
-## Commander
 ![Loz Commander](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozcommander_up4.png?raw=true)
 
 # Offensive/Defensive Structures
