@@ -27,4 +27,14 @@
 ### Javelin
 ![Javelin](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedjavelin.png?raw=true)
 
+## Tech 3 Defensive / Offensive Structures
+### Large Shield Generator
+![Large Shield Generator](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/largeshieldgenerator.png?raw=true)
+
+### Federation of Kala: Guardian
+![Guardian](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedguardian.png?raw=true)
+
+### Federation of Kala: Bertha
+![Bertha](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedbertha.png?raw=true)
+
 # Mobile Units 
