@@ -3,8 +3,6 @@
 ## Federation of Kala
 ![Federation Commander](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedcommander_up4.png?raw=true)
 
-| test | test |
-
 ## Loz Alliance
 ![Loz Commander](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozcommander_up4.png?raw=true)
 
