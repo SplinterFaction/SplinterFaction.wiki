@@ -20,17 +20,41 @@ The Metal Extractor extracts shit so that you can put shit into other shit and m
 
 The Fission Powerplant is a rinky dink ass powerplant that allows you to morph some shit because IT'S MORBIN TIME!
 
-### Fission Powerplant
-![Supply Depott](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/estorage.png?raw=true)
+### Supply Depot
+![Supply Depot](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/estorage.png?raw=true)
 
 The Storage Depot stores shit so that you can build shit. Because without shit, you wouldn't have shit.
 
 ## Tech 1 Economy Structures
+### Metal Extractor
+![Metal Extractor](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/metalextractor_up1.png?raw=true)
 
 ## Tech 2 Economy Structures
+### Metal Extractor
+![Metal Extractor](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/metalextractor_up2.png?raw=true)
+
+### Fusion Powerplant
+![Fusion Powerplant](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/egeothermal.png?raw=true)
+
+### Medium Supply Depot
+![Medium Supply Depot](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/mediumsupplydepot.png?raw=true)
+
+### Medium Resource Storage
+![Medium Resource Storage](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/mediumstorage.png?raw=true)
 
 ## Tech 3 Economy Structures
+### Metal Extractor
+![Metal Extractor](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/metalextractor_up3.png?raw=true)
 
+### Cold Fusion Powerplant
+![Cold Fusion Powerplant](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/efusion2.png?raw=true)
+
+### Large Resource Storage
+![Large Resource Storage](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/largestorage.png?raw=true)
+
+## Tech 4 Economy Structures
+### Black Hole Powerplant
+![Black Hole Powerplant](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/blackholepowerplant.png?raw=true)
 
 # Defensive / Offensive Structures
 
