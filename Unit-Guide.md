@@ -110,6 +110,18 @@ This is the mobile anti-air unit of the Alliance. They possess both an anti-air 
 ## Tech 3 Air Units
 
 ## Tech 3 Ground Units
+### Federation of Kala: Goliath
+![Goliath](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedgoliath.png?raw=true)
+
+### Federation of Kala: Juggernaut
+![Juggernaut](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedjuggernaut.png?raw=true)
+
+### Loz Alliance: Mammoth
+![Mammoth](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozmammoth.png?raw=true)
+
+### Loz Alliance: SilverBack
+![SilverBack](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozsilverback.png?raw=true)
+
 
 ## Tech 3 Ship Units
 
