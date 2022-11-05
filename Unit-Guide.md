@@ -100,6 +100,18 @@ The Storage Depot stores shit so that you can build shit. Because without shit, 
 ### Large Shield Generator
 ![Large Shield Generator](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/largeshieldgenerator.png?raw=true)
 
+### Federation of Kala: Guardian
+![Guardian](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedguardian.png?raw=true)
+
+### Federation of Kala: Bertha
+![Bertha](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedbertha.png?raw=true)
+
+### Loz Alliance: Annihilator
+![Annihilator](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozannihilator.png?raw=true)
+
+### Loz Alliance: Intimidator
+![Intimidator](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozintimidator.png?raw=true)
+
 # Mobile Units
 
 ## Factories
