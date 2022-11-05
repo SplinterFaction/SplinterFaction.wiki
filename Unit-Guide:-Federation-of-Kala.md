@@ -62,7 +62,6 @@ the Commanders can build, fight, reclaim minerals from surrounding resources, an
 ### Crow
 ![Crow](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedcrow.png?raw=true)
 
----------
 
 ## Tech 1 Ground Units
 ### A.K.
@@ -83,7 +82,7 @@ the Commanders can build, fight, reclaim minerals from surrounding resources, an
 ### Crasher
 ![Crasher](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedcrasher.png?raw=true)
 
----------
+
 
 ## Tech 1 Ship Units
 
@@ -95,6 +94,7 @@ the Commanders can build, fight, reclaim minerals from surrounding resources, an
 
 ### Condor
 ![Condor](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedcondor.png?raw=true)
+
 
 ## Tech 2 Ground Units
 ### Bear
@@ -123,7 +123,6 @@ This is a mobile long-range anti-building artillery. They possess both a precisi
 
 This is a mobile anti-air unit with the sole purpose of defending against air. After all, the best defense is a good offense. 
 
----------
 
 ## Tech 2 Ship Units
 
@@ -138,7 +137,6 @@ This is a mobile anti-air unit with the sole purpose of defending against air. A
 ### Juggernaut
 ![Juggernaut](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedjuggernaut.png?raw=true)
 
----------
 
 ## Tech 3 Ship Units
 
