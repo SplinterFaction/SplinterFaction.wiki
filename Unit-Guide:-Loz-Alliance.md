@@ -34,4 +34,18 @@
 ![Intimidator](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozintimidator.png?raw=true)
 
 # Mobile Units
+## Air Units
+### Air Scout
+![Air Scout](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/airscout.png?raw=true)
 
+### Wasp
+![wasp](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozwasp.png?raw=true)
+
+### Bumblebee
+![Bumblebee](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozbumblebee.png?raw=true)
+
+### Hornet
+![Hornet](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozhornet.png?raw=true)
+
+### Crane
+![Crane](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozcrane.png?raw=true)
