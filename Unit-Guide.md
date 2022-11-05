@@ -63,7 +63,7 @@ The Storage Depot stores shit so that you can build shit. Because without shit, 
 ![Menlo](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedmenlo.png?raw=true)
 
 ### Federation of Kala: Stinger
-![Stinger](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedstinger.png?raw=true)
+![Stinger](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedwasp.png?raw=true)
 
 ### Federation of Kala: Earthquake Mine
 ![Earthquake Mine](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedearthquakemine.png?raw=true)
@@ -75,13 +75,30 @@ The Storage Depot stores shit so that you can build shit. Because without shit, 
 ![Razor](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozrazor.png?raw=true)
 
 ## Tech 2 Defensive / Offensive Structures
-### Federation of Kala: Immolator
-![Immolator](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedimmolator.png?raw=true)
+### Cloaking Tower
+![Cloaking Tower](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/ejammer2.png?raw=true)
+
+### Small Shield Generator
+![Small Shield Generator](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/smallshieldgenerator.png?raw=true)
+
+### HealStation
+![HealStation](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/healstation.png?raw=true)
 
 ### Federation of Kala: Immolator
 ![Immolator](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedimmolator.png?raw=true)
+
+### Federation of Kala: Javelin
+![Javelin](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedjavelin.png?raw=true)
+
+### Loz Alliance: Inferno
+![Inferno](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozinferno.png?raw=true)
+
+### Loz Alliance: Rattlesnake
+![Rattlesnake](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozrattlesnake.png?raw=true)
 
 ## Tech 3 Defensive / Offensive Structures
+### Large Shield Generator
+![Large Shield Generator](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/largeshieldgenerator.png?raw=true)
 
 # Mobile Units
 
