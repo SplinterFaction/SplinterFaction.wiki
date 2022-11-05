@@ -49,3 +49,43 @@
 
 ### Crane
 ![Crane](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozcrane.png?raw=true)
+
+## Ground Units
+### Loz Alliance: Flea
+![Flea](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozflea.png?raw=true)
+
+### Loz Alliance: DiamondBack
+![DiamondBack](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozdiamondback.png?raw=true)
+
+### Loz Alliance: Roach
+![Roach](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozroach.png?raw=true)
+
+### Loz Alliance: Scorpion
+![Scorpion](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozscorpion.png?raw=true)
+
+### Loz Alliance: Reaper
+![Reaper](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozreaper.png?raw=true)
+
+This is the main battle tank for the Alliance. They possess both a heavy railgun as well as burst particle lasers. They excel at keeping their opponents at a longer range. 
+
+### Loz Alliance: Luger
+![Luger](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozluger.png?raw=true)
+
+These guys are the long-range artillery of the Alliance. They possess a high-trajectory plasma cannon that is to be feared.
+
+### Loz Alliance: Pulverizer
+![Pulverizer](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozpulverizer.png?raw=true)
+
+This is the mobile anti-air unit of the Alliance. They possess both an anti-air flak cannon and a constant laser that can hit both air and ground. They're Forboding's favorite poopy unit. 
+
+### Loz Alliance: Mammoth
+![Mammoth](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozmammoth.png?raw=true)
+
+### Loz Alliance: SilverBack
+![SilverBack](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozsilverback.png?raw=true)
+
+### Federation of Kala: Anarchid
+![Anarchid](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedanarchid.png?raw=true)
+
+### Loz Alliance: Eurypterid
+![Eurypterid](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozeurypterid.png?raw=true)
