@@ -37,6 +37,11 @@ The Storage Depot stores shit so that you can build shit. Because without shit, 
 ## Factories
 
 ## Engineers
+### Federation of Kala: Engineer
+![Engineer](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedengineer_up3.png?raw=true)
+
+### Loz Alliance: Engineer
+![Engineer](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozengineer_up3.png?raw=true)
 
 ## Tech 1 Air Units
 ### Neutral Shared: Air Scout
