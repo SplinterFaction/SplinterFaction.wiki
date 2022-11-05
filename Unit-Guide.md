@@ -171,5 +171,7 @@ This is the mobile anti-air unit of the Alliance. They possess both an anti-air 
 ## Tech 4 Special Units
 
 ### Federation of Kala: Anarchid
+![Anarchid](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedanarchid.png?raw=true)
 
 ### Loz Alliance: Eurypterid
+![Eurypterid](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozeurypterid.png?raw=true)
