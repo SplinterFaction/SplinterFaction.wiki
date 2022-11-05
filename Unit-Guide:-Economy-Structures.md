@@ -1,14 +1,14 @@
 # Metal
-## Metal Extractor
+## Metal Extractor - Tech 0
 ![Metal Extractor](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/metalextractor.png?raw=true)
 
-## Metal Extractor 
+## Metal Extractor - Tech 1
 ![Metal Extractor](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/metalextractor_up1.png?raw=true)
 
-## Metal Extractor
+## Metal Extractor - Tech 2
 ![Metal Extractor](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/metalextractor_up2.png?raw=true)
 
-## Metal Extractor
+## Metal Extractor - Tech 3
 ![Metal Extractor](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/metalextractor_up3.png?raw=true)
 
 # Energy
