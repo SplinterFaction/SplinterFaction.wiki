@@ -43,6 +43,11 @@ The Storage Depot stores shit so that you can build shit. Because without shit, 
 # Mobile Units
 
 ## Factories
+### Federation of Kala
+![Federation Factory](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/f1landfac.png?raw=true)
+
+### Loz Alliance
+![Loz Factory](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/f2landfac.png?raw=true)
 
 ## Engineers
 ### Federation of Kala: Engineer
