@@ -3,8 +3,7 @@
 ## Tech 0 Economy Structures
 
 ### Metal Extractor
-![Metal Extractor](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/metalextractor.png?raw=true)
-The Metal Extractor extracts shit so that you can put shit into other shit and make shit.
+![Metal Extractor](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/metalextractor.png?raw=true) The Metal Extractor extracts shit so that you can put shit into other shit and make shit.
 
 ## Tech 1 Economy Structures
 
