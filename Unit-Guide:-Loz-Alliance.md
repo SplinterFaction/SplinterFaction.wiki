@@ -1,6 +1,10 @@
 # Commander
 ![Loz Commander](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozcommander_up4.png?raw=true)
 
+The commander of the Alliance possesses a railgun as well as a shield. In order to gain access to later techs one must upgrade the commander which will boost the health, damage, and build speed. They also get a tad bit on the heavier side as you tech up.
+
+The Commanders can build, fight, reclaim minerals from surrounding resources, and tech up. When the commander dies you lose.
+
 # Offensive/Defensive Structures
 ## Tech 1 Offensive/Defensive Structures
 ### Jericho
