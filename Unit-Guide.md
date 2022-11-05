@@ -16,9 +16,7 @@
 The Metal Extractor extracts shit so that you can put shit into other shit and make shit.
 
 ### Fission Powerplant
-![Fission Powerplant](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/esolar2.png?raw=true)
-
-The Fission Powerplant is a rinky dink ass powerplant that allows you to morph some shit because IT'S MORBIN TIME!
+![Fission Powerplant](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/esolar2.png?raw=true) | The Fission Powerplant is a rinky dink ass powerplant that allows you to morph some shit because IT'S MORBIN TIME!
 
 ### Fission Powerplant
 ![Supply Depott](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/estorage.png?raw=true)
