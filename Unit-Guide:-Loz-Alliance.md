@@ -12,7 +12,7 @@
 ![Razor](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozrazor.png?raw=true)
 
 ## Tech 2 Offensive/Defensive Structures
-## Cloaking Tower
+### Cloaking Tower
 ![Cloaking Tower](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/ejammer2.png?raw=true)
 
 ---
@@ -45,71 +45,73 @@
 
 # Mobile Units
 ## Air Units
-### Air Scout
+### Tech 1 Air Units
+#### Air Scout
 ![Air Scout](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/airscout.png?raw=true)
 
----------
-### Wasp
+---
+#### Wasp
 ![wasp](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozwasp.png?raw=true)
 
----------
-### Bumblebee
+---
+#### Bumblebee
 ![Bumblebee](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozbumblebee.png?raw=true)
 
----------
-### Hornet
+---
+### Tech 2 Air Units
+#### Hornet
 ![Hornet](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozhornet.png?raw=true)
 
----------
-### Crane
+---
+#### Crane
 ![Crane](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozcrane.png?raw=true)
 
 ## Ground Units
-### Flea
+### Tech 1 Ground Units
+#### Flea
 ![Flea](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozflea.png?raw=true)
 
----------
-### DiamondBack
+---
+#### DiamondBack
 ![DiamondBack](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozdiamondback.png?raw=true)
 
----------
-### Roach
+---
+#### Roach
 ![Roach](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozroach.png?raw=true)
 
----------
-### Scorpion
+---
+#### Scorpion
 ![Scorpion](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozscorpion.png?raw=true)
 
----------
-### Reaper
+---
+### Tech 2 Ground Units
+#### Reaper
 ![Reaper](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozreaper.png?raw=true)
 
 This is the main battle tank for the Alliance. They possess both a heavy railgun as well as burst particle lasers. They excel at keeping their opponents at a longer range. 
 
----------
-### Luger
+---
+#### Luger
 ![Luger](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozluger.png?raw=true)
 
 These guys are the long-range artillery of the Alliance. They possess a high-trajectory plasma cannon that is to be feared.
 
----------
-### Pulverizer
+---
+#### Pulverizer
 ![Pulverizer](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozpulverizer.png?raw=true)
 
 This is the mobile anti-air unit of the Alliance. They possess both an anti-air flak cannon and a constant laser that can hit both air and ground. They're Forboding's favorite poopy unit. 
 
----------
-### Mammoth
+---
+### Tech 3 Ground Units
+#### Mammoth
 ![Mammoth](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozmammoth.png?raw=true)
 
----------
-### SilverBack
+---
+#### SilverBack
 ![SilverBack](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozsilverback.png?raw=true)
 
----------
-### Federation of Kala: Anarchid
-![Anarchid](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedanarchid.png?raw=true)
-
----------
-### Eurypterid
+---
+### Tech 4 Ground Units
+#### Eurypterid
 ![Eurypterid](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozeurypterid.png?raw=true)
