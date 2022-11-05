@@ -50,7 +50,37 @@ The Storage Depot stores shit so that you can build shit. Because without shit, 
 ### Federation of Kala: Bear
 ![Bear](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedbear.png?raw=true)
 
-This is the main battle tank for the Federation. They possess two weapons with a focus on running down the enemy in the form of a particle gun and plasma cannon.
+This is the main battle tank for the Federation. They possess two weapons focused on running down the enemy in the form of a particle gun and plasma cannon.
+
+### Federation of Kala: Cobra
+![Cobra](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedcobra.png?raw=true)
+
+This is a mobile long-range anti-unit artillery. They possess both a burst cannon and cluster rockets that produce a small AoE to damage multiple units within the enemy army. 
+
+### Federation of Kala: Avalanche
+![Avalanche](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedavalanche.png?raw=true)
+
+This is a mobile long-range anti-building artillery. They possess both a precision rocket and a plasma volley which makes for a nice mixture of single and multi-target damage. 
+
+### Federation of Kala: Phalanx
+![Phalanx](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedphalanx.png?raw=true)
+
+This is a mobile anti-air unit with the sole purpose of defending against air. After all, the best defense is a good offense. 
+
+### Loz Alliance: Reaper
+![Reaper](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozreaper.png?raw=true)
+
+This is the main battle tank for the Alliance. They possess both a heavy railgun as well as burst particle lasers. They excel at keeping their opponents at a longer range. 
+
+### Loz Alliance: Luger
+![Luger](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozluger.png?raw=true)
+
+These guys are the long-range artillery of the Alliance. They possess a high-trajectory plasma cannon that is to be feared.
+
+### Loz Alliance: Pulverizer
+![Pulverizer](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozpulverizer.png?raw=true)
+
+This is the mobile anti-air unit of the Alliance. They possess both an anti-air flak cannon and a constant laser that can hit both air and ground. They're Forboding's favorite poopy unit. 
 
 ## Tech 2 Ship Units
 
