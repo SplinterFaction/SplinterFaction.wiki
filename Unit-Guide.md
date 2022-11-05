@@ -49,6 +49,7 @@ The Storage Depot stores shit so that you can build shit. Because without shit, 
 ## Tech 2 Ground Units
 ### Federation of Kala: Bear
 ![Bear](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedbear.png?raw=true)
+
 This is the main battle tank for the Federation. They possess two weapons with a focus on running down the enemy in the form of a particle gun and plasma cannon.
 
 ## Tech 2 Ship Units
