@@ -45,23 +45,31 @@ The Commanders can build, fight, reclaim minerals from surrounding resources, an
 ## Factory
 ![Federation Factory](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/f1landfac.png?raw=true)
 
+Produces the Federation units. 
+
 ## Engineers
 ![Engineer](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedengineer_up3.png?raw=true)
+
+These possess the non-combat capabilities of the commander and can build Federation buildings of their respective tech level.
 
 ## Tech 1 Air Units
 ### Air Scout
 ![Air Scout](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/airscout.png?raw=true)
+
+A fast-moving plane with the entire goal of being able to scout out unknown parts of the map. they possess no combat capabilities and have a small health pool.
 
 ---------
 
 ### Sparrow
 ![Sparrow](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedsparrow.png?raw=true)
 
+This is the tech one fighter for the Federation. They possess a particle cannon only capable of attacking air.
 ---------
 
 ### Crow
 ![Crow](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedcrow.png?raw=true)
 
+This is the tech one bomber for the Federation. They release death upon the ground with a volley of plasma bomblets.
 
 ## Tech 1 Ground Units
 ### A.K.
