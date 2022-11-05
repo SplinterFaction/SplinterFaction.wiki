@@ -52,30 +52,46 @@ the Commanders can build, fight, reclaim minerals from surrounding resources, an
 ### Air Scout
 ![Air Scout](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/airscout.png?raw=true)
 
+---------
+
 ### Sparrow
 ![Sparrow](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedsparrow.png?raw=true)
 
+---------
+
 ### Crow
 ![Crow](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedcrow.png?raw=true)
+
+---------
 
 ## Tech 1 Ground Units
 ### A.K.
 ![A.K.](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedak.png?raw=true)
 
+---------
+
 ### Storm
 ![Storm](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedstorm.png?raw=true)
+
+---------
 
 ### Thud
 ![Thud](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedthud.png?raw=true)
 
+---------
+
 ### Crasher
 ![Crasher](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedcrasher.png?raw=true)
+
+---------
 
 ## Tech 1 Ship Units
 
 ## Tech 2 Air Units
 ### Hawk
 ![Hawk](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedhawk.png?raw=true)
+
+---------
 
 ### Condor
 ![Condor](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedcondor.png?raw=true)
@@ -86,20 +102,28 @@ the Commanders can build, fight, reclaim minerals from surrounding resources, an
 
 This is the main battle tank for the Federation. They possess two weapons focused on running down the enemy in the form of a particle gun and plasma cannon.
 
+---------
+
 ### Cobra
 ![Cobra](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedcobra.png?raw=true)
 
 This is a mobile long-range anti-unit artillery. They possess both a burst cannon and cluster rockets that produce a small AoE to damage multiple units within the enemy army. 
+
+---------
 
 ### Avalanche
 ![Avalanche](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedavalanche.png?raw=true)
 
 This is a mobile long-range anti-building artillery. They possess both a precision rocket and a plasma volley which makes for a nice mixture of single and multi-target damage. 
 
+---------
+
 ### Phalanx
 ![Phalanx](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedphalanx.png?raw=true)
 
 This is a mobile anti-air unit with the sole purpose of defending against air. After all, the best defense is a good offense. 
+
+---------
 
 ## Tech 2 Ship Units
 
@@ -109,8 +133,12 @@ This is a mobile anti-air unit with the sole purpose of defending against air. A
 ### Goliath
 ![Goliath](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedgoliath.png?raw=true)
 
+---------
+
 ### Juggernaut
 ![Juggernaut](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedjuggernaut.png?raw=true)
+
+---------
 
 ## Tech 3 Ship Units
 
