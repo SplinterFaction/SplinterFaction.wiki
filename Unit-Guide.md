@@ -41,6 +41,29 @@ The Storage Depot stores shit so that you can build shit. Because without shit, 
 ## Tech 1 Air Units
 
 ## Tech 1 Ground Units
+### Federation of Kala: A.K.
+![A.K.](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedak.png?raw=true)
+
+### Federation of Kala: Storm
+![Storm](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedstorm.png?raw=true)
+
+### Federation of Kala: Thud
+![Thud](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedthud.png?raw=true)
+
+### Federation of Kala: Crasher
+![Crasher](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedcrasher.png?raw=true)
+
+### Loz Alliance: Flea
+![Flea](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozflea.png?raw=true)
+
+### Loz Alliance: DiamondBack
+![DiamondBack](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozdiamondback.png?raw=true)
+
+### Loz Alliance: Roach
+![Roach](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozroach.png?raw=true)
+
+### Loz Alliance: Scorpion
+![Scorpion](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozscorpion.png?raw=true)
 
 ## Tech 1 Ship Units
 
