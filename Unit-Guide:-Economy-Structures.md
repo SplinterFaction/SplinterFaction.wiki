@@ -36,21 +36,21 @@ Generates barely any energy. Unlike Metal Extractors, powerplants do not upgrade
 ## Fusion Powerplant
 ![Fusion Powerplant](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/egeothermal.png?raw=true)
 
-Generates a small amount of energy.
+Generates a basic amount of energy.
 
 ---
 
 ## Cold Fusion Powerplant
 ![Cold Fusion Powerplant](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/efusion2.png?raw=true)
 
-Generates a fair amount of energy.
+Generates a large amount of energy.
 
 ---
 
 ## Black Hole Powerplant
 ![Black Hole Powerplant](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/blackholepowerplant.png?raw=true)
 
-Generates a large amount of energy. 
+Generates a massive amount of energy. 
 
 # Supply
 ## Supply Depot
@@ -63,7 +63,7 @@ Increases supply cap slightly, while providing a little extra storage for resour
 ## Medium Supply Depot
 ![Medium Supply Depot](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/mediumsupplydepot.png?raw=true)
 
-Increases supply cap by a fair bit, while providing extra storage for resources.
+Increases supply cap by a fair bit.
 
 
 # Storage
