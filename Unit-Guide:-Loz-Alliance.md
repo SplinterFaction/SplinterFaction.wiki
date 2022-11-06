@@ -74,6 +74,7 @@ The long-range artillery the Loz Alliance takes pride in. Fires a mass of conden
 Creates an encompassing shield with more health capable of blocking tech 3 artillery efficiently. 
 
 # Mobile Units
+
 ##Factories
 ![Loz Land Factory](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/f2landfac.png?raw=true)
 
