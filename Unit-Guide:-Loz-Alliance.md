@@ -136,6 +136,8 @@ The tech 1 main battle tank for the Loz Alliance. Possesses a light railgun.
 
 The tech one artillery for the Alliance. Launches a single missile with homing capabilities, and also does pretty well against air. Lezrick's favorite unit.
 
+---
+
 ### Tech 2 Ground Units
 #### Reaper
 ![Reaper](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozreaper.png?raw=true)
@@ -169,6 +171,8 @@ The tech 3 main battle tank of the Alliance. The vigorous hunk of metal contains
 ![SilverBack](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozsilverback.png?raw=true)
 
 The All In One version of the Mammoth, is probably the peak of the Loz Alliance's engineering. Possesses a powerful railgun, a heatray with consistent damage, as well as double light railguns. Also produces a powerful personal shield that recharges out of combat. 
+
+---
 
 ### Tech 4 Ground Units
 #### Eurypterid
