@@ -42,7 +42,7 @@ The Commanders can build, fight, reclaim minerals from surrounding resources, an
 ![Bertha](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedbertha.png?raw=true)
 
 # Mobile Units 
-## Factories
+## Factory
 ![Federation Factory](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/f1landfac.png?raw=true)
 
 Produces the Federation's ground units. 
