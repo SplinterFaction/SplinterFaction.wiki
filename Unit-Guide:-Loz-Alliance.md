@@ -23,7 +23,7 @@ The tech 1 anti-air turret for the Alliance. Fires a consistent laser beam.
 ### Cloaking Tower
 ![Cloaking Tower](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/ejammer2.png?raw=true)
 
-Cloaks ally units and buildings, but not itself. 
+Cloaks allied units and buildings, but not itself. 
 
 ---
 
