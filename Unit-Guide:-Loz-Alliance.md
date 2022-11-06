@@ -109,6 +109,8 @@ The tech 1 interceptor of the Loz Alliance. Possesses a railgun as well as point
 
 The tech 1 bomber of the Alliance. Drops a concentrated plasma bomb from above. 
 
+---
+
 ### Tech 2 Air Units
 #### Hornet
 ![Hornet](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozhornet.png?raw=true)
