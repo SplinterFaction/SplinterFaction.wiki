@@ -93,7 +93,7 @@ The tech 1 interceptor of the Loz Alliance. Possesses a railgun as well as point
 #### Bumblebee
 ![Bumblebee](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozbumblebee.png?raw=true)
 
-The tech 2 bomber of the Alliance. Drops a concentrated plasma bomb from above. 
+The tech 1 bomber of the Alliance. Drops a concentrated plasma bomb from above. 
 
 ### Tech 2 Air Units
 #### Hornet
@@ -127,8 +127,10 @@ A small raider with the intent of finding and killing defenseless buildings and 
 #### Roach
 ![Roach](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozroach.png?raw=true)
 
-The tech one main battle tank for the Loz Alliance. Possesses a light railgun. 
+The tech 1 main battle tank for the Loz Alliance. Possesses a light railgun. 
+
 ---
+
 #### Scorpion
 ![Scorpion](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozscorpion.png?raw=true)
 
@@ -141,12 +143,14 @@ The tech one artillery for the Alliance. Launches a single missile with homing c
 This is the main battle tank for the Alliance. They possess both a heavy railgun as well as burst particle lasers. They excel at keeping their opponents at a longer range. 
 
 ---
+
 #### Luger
 ![Luger](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozluger.png?raw=true)
 
 These guys are the long-range artillery of the Alliance. They possess a high-trajectory plasma cannon that is to be feared.
 
 ---
+
 #### Pulverizer
 ![Pulverizer](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozpulverizer.png?raw=true)
 
