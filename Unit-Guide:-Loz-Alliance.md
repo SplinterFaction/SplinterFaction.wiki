@@ -117,7 +117,7 @@ A high-speed small unit with the sole intention of scouting out enemies, thus th
 
 ---
 
-#### DiamondBack
+#### Diamondback
 ![DiamondBack](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozdiamondback.png?raw=true)
 
 A small raider with the intent of finding and killing defenseless buildings and units. They are very weak in frontal fights. 
