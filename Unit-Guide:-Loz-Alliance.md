@@ -74,6 +74,20 @@ The long-range artillery the Loz Alliance takes pride in. Fires a mass of conden
 Creates an encompassing shield with more health capable of blocking tech 3 artillery efficiently. 
 
 # Mobile Units
+##Factories
+![Loz Land Factory](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/f2landfac.png?raw=true)
+
+Produces the Alliance's units.
+
+---
+
+##Engineers
+![Engineer](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozengineer.png?raw=true)
+
+These possess the non-combat capabilities of the commander and can build Alliance buildings of their respective tech level.
+
+---
+
 ## Air Units
 ### Tech 1 Air Units
 #### Air Scout
