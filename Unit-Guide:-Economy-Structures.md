@@ -2,14 +2,28 @@
 ## Metal Extractor - Tech 0
 ![Metal Extractor](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/metalextractor.png?raw=true)
 
+The first metal extractor. produces a small amount of metal with no energy upkeep. Can only be built on designated metal spots. Upgrades into the next tech's metal extractor. 
+
+---
+
 ## Metal Extractor - Tech 1
 ![Metal Extractor](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/metalextractor_up1.png?raw=true)
+
+Produces slightly more Metal with a small energy upkeep. Upgrades into the next tech's metal extractor.
+
+---
 
 ## Metal Extractor - Tech 2
 ![Metal Extractor](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/metalextractor_up2.png?raw=true)
 
+Produces a moderate amount of metal with average energy upkeep. Upgrades into the next tech's metal extractor.
+
+---
+
 ## Metal Extractor - Tech 3
 ![Metal Extractor](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/metalextractor_up3.png?raw=true)
+
+Produces a large amount of metal with high energy upkeep. 
 
 # Energy
 ## Fission Powerplant
