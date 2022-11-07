@@ -17,7 +17,7 @@ The tech 1 anti-ground turret for the Federation. This turret is equipped with a
 ### Stinger
 ![Stinger](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedwasp.png?raw=true)
 
-the tech 1 anti-air turret for the Federation. The Stinger is equipped with a flashy laser which is best at creating a light show. 
+The tech 1 anti-air turret for the Federation. The Stinger is equipped with a flashy laser which is best at creating a light show. 
 
 ---
 
@@ -162,28 +162,28 @@ The tech 2 air transport for the Federation. Equipped with a particle cannon to 
 ### Bear
 ![Bear](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedbear.png?raw=true)
 
-This is the main battle tank for the Federation. They possess two weapons focused on running down the enemy in the form of a particle gun and plasma cannon.
+This is the tech 2 main battle tank for the Federation. They possess two weapons focused on running down the enemy in the form of a particle gun and plasma cannon.
 
 ---------
 
 ### Cobra
 ![Cobra](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedcobra.png?raw=true)
 
-This is a mobile long-range anti-unit artillery. They possess both a burst cannon and cluster rockets that produce a small AoE to damage multiple units within the enemy army. 
+This is the tech 2 mobile long-range anti-unit artillery. They possess both a burst cannon and cluster rockets that produce a small AoE to damage multiple units within the enemy army. 
 
 ---------
 
 ### Avalanche
 ![Avalanche](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedavalanche.png?raw=true)
 
-This is a mobile long-range anti-building artillery. They possess both a precision rocket and a plasma volley which makes for a nice mixture of single and multi-target damage. 
+This is the tech 2 mobile long-range anti-building artillery. They possess both a precision rocket and a plasma volley which makes for a nice mixture of single and multi-target damage. 
 
 ---------
 
 ### Phalanx
 ![Phalanx](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedphalanx.png?raw=true)
 
-This is a mobile anti-air unit with the sole purpose of defending against air. After all, the best defense is a good offense. 
+This is the tech 2 mobile anti-air unit with the sole purpose of defending against air. After all, the best defense is a good offense. 
 
 
 ## Tech 2 Ship Units
