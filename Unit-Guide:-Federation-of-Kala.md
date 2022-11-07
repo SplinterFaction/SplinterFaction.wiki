@@ -24,7 +24,7 @@ The tech 1 anti-air turret for the Federation. The Stinger is equipped with a fl
 ### Earthquake Mine
 ![Earthquake Mine](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedearthquakemine.png?raw=true)
 
-The absolute cutest lil thing that will shoot a missile from stealth before getting blown up. 
+The absolute cutest lil thing that will shoot a missile from stealth before getting blown up by the enemy. 
 
 
 ## Tech 2 Defensive / Offensive Structures
