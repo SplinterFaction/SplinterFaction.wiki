@@ -17,7 +17,7 @@ The tech 1 anti-ground turret for the Alliance. Sprays a missile barrage.
 ### Razor
 ![Razor](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/lozrazor.png?raw=true)
 
-The tech 1 anti-air turret for the Alliance. Fires a consistent laser beam.
+The tech 1 anti-air turret for the Alliance. Fires a flashy laser which is best at creating a light show.
 
 ## Tech 2 Offensive/Defensive Structures
 ### Cloaking Tower
