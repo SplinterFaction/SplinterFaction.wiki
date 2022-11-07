@@ -79,7 +79,7 @@ The tech 3 anti-ground turret of the Federation. This bunker-like unit wields a 
 ### Federation of Kala: Bertha
 ![Bertha](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedbertha.png?raw=true)
 
-The long-range artillery the Federation of Kala is quite content with. Fires a volley of multiple plasma projectiles. 
+The long-range artillery the Federation of Kala is quite content with. Possesses the same weapon as the Guardian but long-range. 
 
 # Mobile Units 
 ## Factory
