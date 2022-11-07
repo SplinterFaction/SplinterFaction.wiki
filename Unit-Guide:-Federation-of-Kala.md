@@ -17,7 +17,7 @@ The tech 1 anti-ground turret for the Federation. This turret is equipped with a
 ### Stinger
 ![Stinger](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/fedwasp.png?raw=true)
 
-The tech 1 anti-air turret for the Federation. The Stinger is equipped with a flashy laser which is best at creating a light show. 
+The tech 1 anti-air turret for the Federation. The Stinger is equipped with a machine gun. 
 
 ---
 
