@@ -37,7 +37,7 @@ Provides a small shield for allied units and buildings to take shelter in.
 ### HealStation
 ![HealStation](https://github.com/SplinterFaction/SplinterFaction/blob/master/unitpicsforwiki/healstation.png?raw=true)
 
-Provides 50 health per second out of combat to every friendly unit and building while out of combat. 
+Provides 50 health per second to every friendly unit and building while out of combat. 
 
 ---
 
